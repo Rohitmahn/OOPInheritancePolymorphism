@@ -1,0 +1,14 @@
+F:\DotNetMastery\OOPInheritancePolymorphism\bin\Debug\net9.0\OOPInheritancePolymorphism.exe
+F:\DotNetMastery\OOPInheritancePolymorphism\bin\Debug\net9.0\OOPInheritancePolymorphism.deps.json
+F:\DotNetMastery\OOPInheritancePolymorphism\bin\Debug\net9.0\OOPInheritancePolymorphism.runtimeconfig.json
+F:\DotNetMastery\OOPInheritancePolymorphism\bin\Debug\net9.0\OOPInheritancePolymorphism.dll
+F:\DotNetMastery\OOPInheritancePolymorphism\bin\Debug\net9.0\OOPInheritancePolymorphism.pdb
+F:\DotNetMastery\OOPInheritancePolymorphism\obj\Debug\net9.0\OOPInheritancePolymorphism.GeneratedMSBuildEditorConfig.editorconfig
+F:\DotNetMastery\OOPInheritancePolymorphism\obj\Debug\net9.0\OOPInheritancePolymorphism.AssemblyInfoInputs.cache
+F:\DotNetMastery\OOPInheritancePolymorphism\obj\Debug\net9.0\OOPInheritancePolymorphism.AssemblyInfo.cs
+F:\DotNetMastery\OOPInheritancePolymorphism\obj\Debug\net9.0\OOPInheritancePolymorphism.csproj.CoreCompileInputs.cache
+F:\DotNetMastery\OOPInheritancePolymorphism\obj\Debug\net9.0\OOPInheritancePolymorphism.dll
+F:\DotNetMastery\OOPInheritancePolymorphism\obj\Debug\net9.0\refint\OOPInheritancePolymorphism.dll
+F:\DotNetMastery\OOPInheritancePolymorphism\obj\Debug\net9.0\OOPInheritancePolymorphism.pdb
+F:\DotNetMastery\OOPInheritancePolymorphism\obj\Debug\net9.0\OOPInheritancePolymorphism.genruntimeconfig.cache
+F:\DotNetMastery\OOPInheritancePolymorphism\obj\Debug\net9.0\ref\OOPInheritancePolymorphism.dll
